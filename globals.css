@@ -1,0 +1,11 @@
+:root {
+  --primary-color: #4CAF50;
+  --secondary-color: #ff9800;
+  --font-family: 'Arial, sans-serif';
+  --font-size: 16px;
+  --border-radius: 5px;
+
+  --s-transition-quickly: 0.05s ease;
+  --s-transition-slowly: 0.2s ease;
+  --s-transition-mobile: 0.4s ease;
+}

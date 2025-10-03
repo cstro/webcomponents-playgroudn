@@ -1,0 +1,46 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Components Playground</title>
+    <link rel="stylesheet" href="globals.css" />
+
+    <style>
+      button {
+        background: red;
+      }
+    </style>
+
+    <script type="module">
+      import "./my-button.js";
+      import "./s-toast.js";
+
+      const group = document.querySelector("s-toast-group");
+      document.getElementById("btn1").addEventListener("click", () => {
+        group.add("Button clicked!");
+      });
+
+      group.addEventListener("dismiss", (e) => {
+        console.log("Toast dismissed", e.target);
+        e.target.remove();
+      });
+    </script>
+  </head>
+  <body>
+    <template id="my-button-template">
+      <style>
+        button {
+          color: var(--primary-color);
+          border: 2px dotted black;
+        }
+      </style>
+      <button>I'm in the shadow DOM</button>
+    </template>
+
+    <my-button id="btn1">Hello</my-button>
+
+    <s-toast-group>
+      <s-toast>Hello, world</s-toast>
+    </s-toast-group>
+  </body>
+</html>

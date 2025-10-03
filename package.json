@@ -1,0 +1,13 @@
+{
+  "name": "webcomponents-playground",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "scripts": {
+    "dev": "http-server -c-1 -p 8080"
+  },
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
+}
